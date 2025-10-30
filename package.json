@@ -1,0 +1,24 @@
+{
+	"name": "electronix",
+	"version": "0.0.1",
+	"description": "electronix",
+	"main": "index.js",
+	"type": "module",
+	"scripts": {},
+	"files": [
+		"/src"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/varvolta/electronix.git"
+	},
+	"keywords": [
+		"electronix"
+	],
+	"author": "Vahe Arzumanyan",
+	"license": "ISC",
+	"bugs": {
+		"url": "https://github.com/varvolta/electronix/issues"
+	},
+	"homepage": "https://github.com/varvolta/electronix#readme"
+}
